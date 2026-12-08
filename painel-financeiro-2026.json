@@ -1,0 +1,2110 @@
+{
+  "comparacao": {
+    "base": [
+      0,
+      2
+    ],
+    "comp": [
+      9,
+      11
+    ]
+  },
+  "despesas": [
+    {
+      "itens": [
+        {
+          "nome": "Aluguel ou financiamento imobiliário",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Condomínio",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "IPTU (parcelado)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Energia elétrica",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Água e esgoto",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Gás",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Internet e telefone",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Manutenção e reparos da casa",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Diarista e serviços domésticos",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Moradia"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Supermercado",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Padaria e cafés",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Restaurantes e delivery",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Alimentação"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Combustível",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Aplicativos e transporte público",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Manutenção do veículo",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "IPVA e seguro do veículo",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Transporte"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Plano de saúde",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Farmácia e medicamentos",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Consultas e exames",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Academia e atividade física",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Saúde"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Faculdade ou pós-graduação",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Cursos e idiomas",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Livros e material",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Educação"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Filhos: atividades e material escolar",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Pets (ração e veterinário)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Ajuda a familiares",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Família e dependentes"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Streaming e assinaturas",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Saídas e entretenimento",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Viagens e passeios",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Presentes e datas especiais",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Lazer e assinaturas"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Roupas e calçados",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Salão e barbearia",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Vestuário e cuidados pessoais"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Financiamento do veículo",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Empréstimo pessoal",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Juros, multas e encargos",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Tarifas bancárias",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Dívidas e financiamentos"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Impostos e taxas (documentos, licenças)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Seguros (vida e residencial)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Imprevistos e emergências",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Doações e contribuições",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Impostos, seguros e outros"
+    }
+  ],
+  "exemplo": false,
+  "faixa": {
+    "fim": 12,
+    "ini": 1
+  },
+  "fundo": "turquesa",
+  "historico": {
+    "2026": {
+      "comparacao": {
+        "base": [
+          0,
+          2
+        ],
+        "comp": [
+          9,
+          11
+        ]
+      },
+      "despesas": [
+        {
+          "itens": [
+            {
+              "nome": "Aluguel ou financiamento imobiliário",
+              "valores": [
+                2000,
+                2000,
+                2000,
+                2000,
+                2000,
+                2000,
+                2000,
+                2000,
+                2000,
+                2000,
+                2000,
+                2000
+              ]
+            },
+            {
+              "nome": "Condomínio",
+              "valores": [
+                650,
+                650,
+                650,
+                650,
+                650,
+                650,
+                680,
+                680,
+                680,
+                680,
+                680,
+                680
+              ]
+            },
+            {
+              "nome": "IPTU (parcelado)",
+              "valores": [
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150
+              ]
+            },
+            {
+              "nome": "Energia elétrica",
+              "valores": [
+                230,
+                220,
+                215,
+                210,
+                240,
+                280,
+                310,
+                320,
+                290,
+                260,
+                240,
+                260
+              ]
+            },
+            {
+              "nome": "Água e esgoto",
+              "valores": [
+                120,
+                120,
+                120,
+                120,
+                120,
+                120,
+                120,
+                120,
+                120,
+                120,
+                120,
+                120
+              ]
+            },
+            {
+              "nome": "Gás",
+              "valores": [
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90
+              ]
+            },
+            {
+              "nome": "Internet e telefone",
+              "valores": [
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150,
+                150
+              ]
+            },
+            {
+              "nome": "Manutenção e reparos da casa",
+              "valores": [
+                0,
+                120,
+                0,
+                0,
+                250,
+                0,
+                0,
+                90,
+                0,
+                0,
+                0,
+                180
+              ]
+            },
+            {
+              "nome": "Diarista e serviços domésticos",
+              "valores": [
+                240,
+                240,
+                240,
+                240,
+                240,
+                240,
+                240,
+                240,
+                240,
+                240,
+                240,
+                240
+              ]
+            }
+          ],
+          "nome": "Moradia"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Supermercado",
+              "valores": [
+                1300,
+                1280,
+                1320,
+                1350,
+                1340,
+                1380,
+                1400,
+                1360,
+                1390,
+                1420,
+                1450,
+                1650
+              ]
+            },
+            {
+              "nome": "Padaria e cafés",
+              "valores": [
+                120,
+                115,
+                125,
+                118,
+                122,
+                120,
+                128,
+                124,
+                119,
+                121,
+                126,
+                130
+              ]
+            },
+            {
+              "nome": "Restaurantes e delivery",
+              "valores": [
+                250,
+                270,
+                290,
+                300,
+                340,
+                380,
+                450,
+                520,
+                600,
+                660,
+                700,
+                780
+              ]
+            }
+          ],
+          "nome": "Alimentação"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Combustível",
+              "valores": [
+                500,
+                480,
+                520,
+                510,
+                495,
+                530,
+                540,
+                505,
+                500,
+                515,
+                490,
+                520
+              ]
+            },
+            {
+              "nome": "Aplicativos e transporte público",
+              "valores": [
+                120,
+                130,
+                110,
+                140,
+                125,
+                115,
+                150,
+                160,
+                120,
+                135,
+                145,
+                170
+              ]
+            },
+            {
+              "nome": "Manutenção do veículo",
+              "valores": [
+                0,
+                0,
+                420,
+                0,
+                0,
+                0,
+                0,
+                280,
+                0,
+                0,
+                150,
+                0
+              ]
+            },
+            {
+              "nome": "IPVA e seguro do veículo",
+              "valores": [
+                250,
+                250,
+                250,
+                250,
+                250,
+                250,
+                250,
+                250,
+                250,
+                250,
+                250,
+                250
+              ]
+            }
+          ],
+          "nome": "Transporte"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Plano de saúde",
+              "valores": [
+                980,
+                980,
+                980,
+                980,
+                980,
+                1100,
+                1100,
+                1100,
+                1100,
+                1100,
+                1100,
+                1100
+              ]
+            },
+            {
+              "nome": "Farmácia e medicamentos",
+              "valores": [
+                150,
+                180,
+                140,
+                160,
+                120,
+                170,
+                190,
+                150,
+                130,
+                160,
+                180,
+                230
+              ]
+            },
+            {
+              "nome": "Consultas e exames",
+              "valores": [
+                100,
+                250,
+                80,
+                100,
+                300,
+                100,
+                100,
+                160,
+                100,
+                100,
+                90,
+                220
+              ]
+            },
+            {
+              "nome": "Academia e atividade física",
+              "valores": [
+                130,
+                130,
+                130,
+                130,
+                130,
+                130,
+                130,
+                130,
+                130,
+                130,
+                130,
+                130
+              ]
+            }
+          ],
+          "nome": "Saúde"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Faculdade ou pós-graduação",
+              "valores": [
+                650,
+                650,
+                650,
+                650,
+                650,
+                650,
+                650,
+                650,
+                650,
+                650,
+                650,
+                650
+              ]
+            },
+            {
+              "nome": "Cursos e idiomas",
+              "valores": [
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180
+              ]
+            },
+            {
+              "nome": "Livros e material",
+              "valores": [
+                40,
+                80,
+                0,
+                60,
+                45,
+                0,
+                90,
+                30,
+                0,
+                50,
+                70,
+                120
+              ]
+            }
+          ],
+          "nome": "Educação"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Filhos: atividades e material escolar",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Pets (ração e veterinário)",
+              "valores": [
+                300,
+                300,
+                300,
+                300,
+                300,
+                480,
+                300,
+                300,
+                300,
+                300,
+                300,
+                300
+              ]
+            },
+            {
+              "nome": "Ajuda a familiares",
+              "valores": [
+                200,
+                200,
+                200,
+                200,
+                200,
+                200,
+                200,
+                200,
+                200,
+                200,
+                200,
+                200
+              ]
+            }
+          ],
+          "nome": "Família e dependentes"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Streaming e assinaturas",
+              "valores": [
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160,
+                160
+              ]
+            },
+            {
+              "nome": "Saídas e entretenimento",
+              "valores": [
+                300,
+                280,
+                320,
+                330,
+                350,
+                380,
+                420,
+                400,
+                450,
+                500,
+                600,
+                650
+              ]
+            },
+            {
+              "nome": "Viagens e passeios",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1800,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Presentes e datas especiais",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                180,
+                200,
+                0,
+                0,
+                0,
+                0,
+                0,
+                400
+              ]
+            }
+          ],
+          "nome": "Lazer e assinaturas"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Roupas e calçados",
+              "valores": [
+                150,
+                120,
+                200,
+                130,
+                140,
+                250,
+                160,
+                150,
+                220,
+                170,
+                350,
+                600
+              ]
+            },
+            {
+              "nome": "Salão e barbearia",
+              "valores": [
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180,
+                180
+              ]
+            }
+          ],
+          "nome": "Vestuário e cuidados pessoais"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Financiamento do veículo",
+              "valores": [
+                700,
+                700,
+                700,
+                700,
+                700,
+                700,
+                700,
+                700,
+                700,
+                700,
+                700,
+                700
+              ]
+            },
+            {
+              "nome": "Empréstimo pessoal",
+              "valores": [
+                300,
+                300,
+                300,
+                300,
+                300,
+                300,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Juros, multas e encargos",
+              "valores": [
+                0,
+                90,
+                0,
+                60,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Tarifas bancárias",
+              "valores": [
+                25,
+                25,
+                25,
+                25,
+                25,
+                25,
+                25,
+                25,
+                25,
+                25,
+                25,
+                25
+              ]
+            }
+          ],
+          "nome": "Dívidas e financiamentos"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Impostos e taxas (documentos, licenças)",
+              "valores": [
+                0,
+                0,
+                0,
+                180,
+                0,
+                0,
+                0,
+                0,
+                150,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Seguros (vida e residencial)",
+              "valores": [
+                95,
+                95,
+                95,
+                95,
+                95,
+                95,
+                95,
+                95,
+                95,
+                95,
+                95,
+                95
+              ]
+            },
+            {
+              "nome": "Imprevistos e emergências",
+              "valores": [
+                200,
+                0,
+                0,
+                450,
+                0,
+                0,
+                0,
+                300,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Doações e contribuições",
+              "valores": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
+              ]
+            }
+          ],
+          "nome": "Impostos, seguros e outros"
+        }
+      ],
+      "exemplo": false,
+      "faixa": {
+        "fim": 12,
+        "ini": 1
+      },
+      "fundo": "turquesa",
+      "investimentos": [
+        {
+          "nome": "Reserva de emergência (Selic / CDB liquidez)",
+          "valores": [
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500
+          ]
+        },
+        {
+          "nome": "Renda fixa (CDB, LCI/LCA, IPCA+)",
+          "valores": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        },
+        {
+          "nome": "Fundos imobiliários (FIIs)",
+          "valores": [
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400
+          ]
+        },
+        {
+          "nome": "Ações e ETFs",
+          "valores": [
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400,
+            400
+          ]
+        },
+        {
+          "nome": "Previdência (PGBL/VGBL)",
+          "valores": [
+            300,
+            300,
+            300,
+            300,
+            300,
+            300,
+            300,
+            300,
+            300,
+            300,
+            300,
+            300
+          ]
+        },
+        {
+          "nome": "Outros (multimercado, cripto)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            300,
+            0,
+            0,
+            0,
+            0,
+            0,
+            800
+          ]
+        }
+      ],
+      "lucroAcumulado": 0,
+      "periodo": {
+        "ano": 2026,
+        "mes": 1
+      },
+      "premissas": {
+        "metaMargem": 0.25,
+        "patrimonioInicial": 25000,
+        "rentabilidade": 0.008,
+        "saldoInicial": 10000
+      },
+      "receitas": [
+        {
+          "itens": [
+            {
+              "nome": "Salário líquido mensal",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Férias",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "13º salário (líquido)",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Adicional de férias (1/3)",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "PLR e bônus",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "nome": "Trabalho (salários e extras)"
+        },
+        {
+          "itens": [
+            {
+              "nome": "Freelances e serviços",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Vendas (usados e marketplace)",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "nome": "Renda extra"
+        },
+        {
+          "itens": [
+            {
+              "calc": "rendimentos",
+              "nome": "Rendimentos de investimentos (vínculo)",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Reembolsos e cashback",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "nome": "Restituição de IR e outras",
+              "valores": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "nome": "Rendimentos e outras"
+        }
+      ],
+      "versao": 1
+    }
+  },
+  "investimentos": [
+    {
+      "nome": "Reserva de emergência (Selic / CDB liquidez)",
+      "valores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nome": "Renda fixa (CDB, LCI/LCA, IPCA+)",
+      "valores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nome": "Fundos imobiliários (FIIs)",
+      "valores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nome": "Ações e ETFs",
+      "valores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nome": "Previdência (PGBL/VGBL)",
+      "valores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nome": "Outros (multimercado, cripto)",
+      "valores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "lucroAcumulado": -138599.76610885773,
+  "periodo": {
+    "ano": 2027,
+    "mes": 1
+  },
+  "premissas": {
+    "metaMargem": 0.25,
+    "patrimonioInicial": 61233.23389114227,
+    "rentabilidade": 0.008,
+    "saldoInicial": 10000
+  },
+  "receitas": [
+    {
+      "itens": [
+        {
+          "nome": "Salário líquido mensal",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Férias",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "13º salário (líquido)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Adicional de férias (1/3)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "PLR e bônus",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Trabalho (salários e extras)"
+    },
+    {
+      "itens": [
+        {
+          "nome": "Freelances e serviços",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Vendas (usados e marketplace)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Renda extra"
+    },
+    {
+      "itens": [
+        {
+          "calc": "rendimentos",
+          "nome": "Rendimentos de investimentos (vínculo)",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Reembolsos e cashback",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "nome": "Restituição de IR e outras",
+          "valores": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nome": "Rendimentos e outras"
+    }
+  ],
+  "versao": 1
+}
